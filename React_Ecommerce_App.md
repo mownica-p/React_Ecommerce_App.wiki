@@ -12,3 +12,5 @@
 5. Category component: https://www.devknus.com/course/tutorialecommerce/ecommerce/6
 
 6. HomePageProductCard: https://www.devknus.com/course/tutorialecommerce/ecommerce/7
+
+7. Track component: https://www.devknus.com/course/tutorialecommerce/ecommerce/8
