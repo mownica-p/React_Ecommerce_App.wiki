@@ -6,3 +6,7 @@
 2. https://www.devknus.com/course/tutorialecommerce/ecommerce/3
 
 3. https://www.devknus.com/course/tutorialecommerce/ecommerce/4
+
+4. HeroSection: https://www.devknus.com/course/tutorialecommerce/ecommerce/5
+ 
+5. Category component: https://www.devknus.com/course/tutorialecommerce/ecommerce/6
