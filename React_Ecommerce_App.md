@@ -14,3 +14,5 @@
 6. HomePageProductCard: https://www.devknus.com/course/tutorialecommerce/ecommerce/7
 
 7. Track component: https://www.devknus.com/course/tutorialecommerce/ecommerce/8
+
+8. Testimonial Component: https://www.devknus.com/course/tutorialecommerce/ecommerce/9
