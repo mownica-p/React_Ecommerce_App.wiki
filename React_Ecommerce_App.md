@@ -19,4 +19,4 @@
 
 9. footer component: https://www.devknus.com/course/tutorialecommerce/ecommerce/10
 
-10. productInfoPage: https://www.devknus.com/course/tutorialecommerce/ecommerce/11
+10. productInfo: https://www.devknus.com/course/tutorialecommerce/ecommerce/11
