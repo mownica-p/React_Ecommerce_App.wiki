@@ -1,0 +1,1 @@
+Firebase Setup: https://www.devknus.com/course/tutorialecommerce/ecommerce/18
