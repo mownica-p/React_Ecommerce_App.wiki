@@ -8,4 +8,6 @@
 
 14.  User dashboard Page: https://www.devknus.com/course/tutorialecommerce/ecommerce/15
 
-15. Create Admin Dashboard Page: https://www.devknus.com/course/tutorialecommerce/ecommerce/16
+15. Admin Dashboard Page: https://www.devknus.com/course/tutorialecommerce/ecommerce/16
+
+16. Add And Update Product Page: https://www.devknus.com/course/tutorialecommerce/ecommerce/17
