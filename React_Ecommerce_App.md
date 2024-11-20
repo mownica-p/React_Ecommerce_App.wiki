@@ -16,3 +16,5 @@
 7. Track component: https://www.devknus.com/course/tutorialecommerce/ecommerce/8
 
 8. Testimonial Component: https://www.devknus.com/course/tutorialecommerce/ecommerce/9
+
+9. footer component: https://www.devknus.com/course/tutorialecommerce/ecommerce/10
