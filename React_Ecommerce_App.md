@@ -11,7 +11,7 @@
  
 5. Category component: https://www.devknus.com/course/tutorialecommerce/ecommerce/6
 
-6. HomePageProductCard: https://www.devknus.com/course/tutorialecommerce/ecommerce/7
+6. HomePageProductCard component: https://www.devknus.com/course/tutorialecommerce/ecommerce/7
 
 7. Track component: https://www.devknus.com/course/tutorialecommerce/ecommerce/8
 
@@ -19,6 +19,8 @@
 
 9. footer component: https://www.devknus.com/course/tutorialecommerce/ecommerce/10
 
-10. productInfo: https://www.devknus.com/course/tutorialecommerce/ecommerce/11
+10. productInfo page: https://www.devknus.com/course/tutorialecommerce/ecommerce/11
 
 11. cart page: https://www.devknus.com/course/tutorialecommerce/ecommerce/12
+
+12. AllProducts page: https://www.devknus.com/course/tutorialecommerce/ecommerce/13
