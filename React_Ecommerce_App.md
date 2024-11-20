@@ -24,3 +24,5 @@
 11. cart page: https://www.devknus.com/course/tutorialecommerce/ecommerce/12
 
 12. AllProducts page: https://www.devknus.com/course/tutorialecommerce/ecommerce/13
+
+13. login and signup page: https://www.devknus.com/course/tutorialecommerce/ecommerce/14
