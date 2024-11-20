@@ -10,3 +10,5 @@
 4. HeroSection: https://www.devknus.com/course/tutorialecommerce/ecommerce/5
  
 5. Category component: https://www.devknus.com/course/tutorialecommerce/ecommerce/6
+
+6. HomePageProductCard: https://www.devknus.com/course/tutorialecommerce/ecommerce/7
