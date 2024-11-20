@@ -18,3 +18,5 @@
 8. Testimonial Component: https://www.devknus.com/course/tutorialecommerce/ecommerce/9
 
 9. footer component: https://www.devknus.com/course/tutorialecommerce/ecommerce/10
+
+10. productInfoPage: https://www.devknus.com/course/tutorialecommerce/ecommerce/11
