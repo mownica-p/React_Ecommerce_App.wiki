@@ -1,11 +1,11 @@
 **React_Ecommerce_App:** 
 
 
-2. https://www.devknus.com/course/tutorialecommerce/ecommerce/2
+2. Ecommerce Project Installation: https://www.devknus.com/course/tutorialecommerce/ecommerce/2
 
-3. https://www.devknus.com/course/tutorialecommerce/ecommerce/3
+3.Create Folder Structure: https://www.devknus.com/course/tutorialecommerce/ecommerce/3
 
-4. https://www.devknus.com/course/tutorialecommerce/ecommerce/4
+4. Create Navbar: https://www.devknus.com/course/tutorialecommerce/ecommerce/4
 
 5. HeroSection component: https://www.devknus.com/course/tutorialecommerce/ecommerce/5
  
