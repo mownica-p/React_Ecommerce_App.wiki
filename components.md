@@ -3,7 +3,7 @@
 
 2. Ecommerce Project Installation: https://www.devknus.com/course/tutorialecommerce/ecommerce/2
 
-3.Create Folder Structure: https://www.devknus.com/course/tutorialecommerce/ecommerce/3
+3. Create Folder Structure: https://www.devknus.com/course/tutorialecommerce/ecommerce/3
 
 4. Create Navbar: https://www.devknus.com/course/tutorialecommerce/ecommerce/4
 
