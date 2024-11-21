@@ -1,23 +1,23 @@
 **React_Ecommerce_App:** 
 
 
-1. https://www.devknus.com/course/tutorialecommerce/ecommerce/2
+2. https://www.devknus.com/course/tutorialecommerce/ecommerce/2
 
-2. https://www.devknus.com/course/tutorialecommerce/ecommerce/3
+3. https://www.devknus.com/course/tutorialecommerce/ecommerce/3
 
-3. https://www.devknus.com/course/tutorialecommerce/ecommerce/4
+4. https://www.devknus.com/course/tutorialecommerce/ecommerce/4
 
-4. HeroSection component: https://www.devknus.com/course/tutorialecommerce/ecommerce/5
+5. HeroSection component: https://www.devknus.com/course/tutorialecommerce/ecommerce/5
  
-5. Category component: https://www.devknus.com/course/tutorialecommerce/ecommerce/6
+6. Category component: https://www.devknus.com/course/tutorialecommerce/ecommerce/6
 
-6. HomePageProductCard component: https://www.devknus.com/course/tutorialecommerce/ecommerce/7
+7. HomePageProductCard component: https://www.devknus.com/course/tutorialecommerce/ecommerce/7
 
-7. Track component: https://www.devknus.com/course/tutorialecommerce/ecommerce/8
+8. Track component: https://www.devknus.com/course/tutorialecommerce/ecommerce/8
 
-8. Testimonial Component: https://www.devknus.com/course/tutorialecommerce/ecommerce/9
+9. Testimonial Component: https://www.devknus.com/course/tutorialecommerce/ecommerce/9
 
-9. footer component: https://www.devknus.com/course/tutorialecommerce/ecommerce/10
+10. footer component: https://www.devknus.com/course/tutorialecommerce/ecommerce/10
 
 
 
